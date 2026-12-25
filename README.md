@@ -1,1 +1,1 @@
-TryHackMe WrietUps
+TryHackMe
